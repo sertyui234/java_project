@@ -1,0 +1,46 @@
+body {
+    background-color: yellowgreen;
+}
+
+.jumbotron {
+    background-color: darkgreen;
+}
+
+.jumbotron h1 {
+    font-size: 6vw;
+}
+
+.jumbotron p {
+    font-size: 2vw;
+}
+
+.body-container {
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 50px;
+}
+
+#search-bar {
+    width: 40vw;
+}
+
+.card img {
+    height: 200px;
+    width: 150px;
+}
+
+.card h2 {
+    text-transform: capitalize;
+}
+
+.checkout {
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.payment{
+    text-align: center;
+    margin: auto;
+}
